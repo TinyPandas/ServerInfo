@@ -1,0 +1,14 @@
+{
+    "type": "code",
+    "modid": "serverinfo",
+    "name": "ServerInfo",
+    "authors": [
+        "Pandas"
+    ],
+    "description": "To be added",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "",
+        "vintagecordapi": "1.1.0"
+    }
+}
